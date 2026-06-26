@@ -1,0 +1,15 @@
+# OpenCV Module Demonstration — Python Dependencies
+#
+# Install with:
+#   pip install -r requirements.txt
+#
+# Notes:
+#   • opencv-contrib-python ALREADY INCLUDES everything in opencv-python.
+#     Install only ONE of the two to avoid conflicts.
+#   • If you already have opencv-python installed, uninstall it first:
+#       pip uninstall opencv-python
+#   • opencv-contrib-python provides extra modules (e.g. SIFT, SURF,
+#     aruco) in addition to all the standard modules used in this demo.
+
+opencv-contrib-python>=4.8.0
+numpy>=1.24.0
